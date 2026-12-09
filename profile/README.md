@@ -10,3 +10,5 @@ One nutty developer. Don't underestimate the power of a squirrel on a mission.
 ## Find us
 
 [TerseSquirrel.com](https://TerseSquirrel.com) · [X](https://x.com/TerseSqrlDev) · [Instagram](https://www.instagram.com/tersesquirrel)
+
+Founded by [Damon Achey](https://Achey.Net) · [X](https://x.com/damon_achey)
