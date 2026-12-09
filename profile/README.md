@@ -1,6 +1,6 @@
 # Terse Squirrel
 
-One nutty developer. Don't underestimate the power of a squirrel on a mission.
+Don't underestimate the power of a squirrel on a mission.
 
 ## What's here
 
