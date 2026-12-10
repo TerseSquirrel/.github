@@ -9,6 +9,6 @@ Don't underestimate the power of a squirrel on a mission.
 
 ## Find us
 
-[TerseSquirrel.com](https://TerseSquirrel.com) · [X.com](https://x.com/TerseSqrlDev) · [Instagram](https://www.instagram.com/tersesquirrel) · [LinkedIn](https://www.linkedin.com/company/tersesquirrel) · [Facebook](https://www.facebook.com/TerseSquirrel) · [YouTube](https://www.youtube.com/@TerseSquirrel) · [Twitch](https://www.twitch.tv/tersesquirreltv)
+[TerseSquirrel.com](https://TerseSquirrel.com) · [X.com](https://x.com/TerseSqrlDev) · [Instagram](https://www.instagram.com/tersesquirrel) · [Facebook](https://www.facebook.com/TerseSquirrel) · [YouTube](https://www.youtube.com/@TerseSquirrel) · [Twitch](https://www.twitch.tv/tersesquirreltv) · [GitHub](https://github.com/TerseSquirrel) · [LinkedIn](https://www.linkedin.com/company/tersesquirrel)
 
 Founded by [Damon Achey](https://Achey.Net) · [X.com](https://x.com/damon_achey)
